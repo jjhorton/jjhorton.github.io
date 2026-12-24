@@ -4,9 +4,16 @@
 <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Using a large LED Matrix over the HUB75 interface to display inferred sensor values">
 <title>Infrared Sensor with an LED Matrix</title>
 
-<link rel='canonical' href='https://jjhorton.co.uk/posts/ir_hub75/'>
 
-<link rel="stylesheet" href="/scss/style.min.cafceab80bd9c57d34a3bee9b2e67b69b7a7589ed7125f09789bb7326211e718.css"><meta property='og:title' content="Infrared Sensor with an LED Matrix">
+<link rel="canonical" href="https://jjhorton.co.uk/posts/ir_hub75/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.9dd7af98b07e23aa7c309e65c71433b5c71d75c419497ec33c3d448971d40405.css">
+<meta property='og:title' content="Infrared Sensor with an LED Matrix">
 <meta property='og:description' content="Using a large LED Matrix over the HUB75 interface to display inferred sensor values">
 <meta property='og:url' content='https://jjhorton.co.uk/posts/ir_hub75/'>
 <meta property='og:site_name' content='James Horton'>
@@ -63,23 +70,17 @@
     </button>
 
     <header>
-        
-            
-            <figure class="site-avatar">
+        <figure class="site-avatar">
                 <a href="/">
-                
-                    
-                    
-                    
-                        
-                        <img src="/img/myavatar_hu_4d1ad2e58582ea55.png" width="300"
-                            height="300" class="site-logo" loading="lazy" alt="Avatar">
-                    
-                
+                    <img src="/img/myavatar.png" 
+                        width="150"
+                        height="150"
+                        class="site-logo"
+                        loading="lazy"
+                        alt="Avatar">
                 </a>
                 
             </figure>
-            
         
         
         <div class="site-meta">
@@ -91,7 +92,7 @@
                 <li>
                     <a 
                         href='https://github.com/jjhorton'
-                        target="_blank"
+                        
                         title="GitHub"
                         rel="me"
                     >
@@ -111,7 +112,7 @@
                 <li>
                     <a 
                         href='https://www.linkedin.com/in/jjhorton/'
-                        target="_blank"
+                        
                         title="LinkedIn"
                         rel="me"
                     >
@@ -132,7 +133,7 @@
                 <li>
                     <a 
                         href='https://twitter.com/JamesjHorton'
-                        target="_blank"
+                        
                         title="Twitter"
                         rel="me"
                     >
@@ -156,8 +157,6 @@
         <li >
             <a href='/' >
                 
-                
-                
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <polyline points="5 12 3 12 12 3 21 12 19 12" />
@@ -176,8 +175,6 @@
         <li >
             <a href='/pages/about/' >
                 
-                
-                
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <circle cx="12" cy="7" r="4" />
@@ -194,8 +191,6 @@
         
         <li >
             <a href='/posts/' >
-                
-                
                 
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
@@ -243,15 +238,13 @@
     
 
             <main class="main full-width">
-    <article class="main-article">
+    <article class="has-image main-article">
     <header class="article-header">
-        <div class="article-image">
-            <a href="/posts/ir_hub75/">
-                
-                    <img src="/img/hub75_header.jpg" loading="lazy" alt="Featured image of post Infrared Sensor with an LED Matrix" />
-                
-            </a>
-        </div>
+    <div class="article-image">
+        <a href="/posts/ir_hub75/">
+            <img alt="Featured image of post Infrared Sensor with an LED Matrix" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/hub75_header.jpg">
+        </a>
+    </div>
     
 
     <div class="article-details">
@@ -273,10 +266,14 @@
     
     
     
-    <footer class="article-time">
+    
+    
+    
+    <footer class="article-meta">
         
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
   <circle cx="18" cy="18" r="4" />
@@ -285,18 +282,23 @@
   <path d="M3 11h16" />
   <path d="M18 16.496v1.504l1 1" />
 </svg>
-                <time class="article-time--published">Jan 31, 2023</time>
+                    <time class="article-time--published" datetime='2023-01-31T00:00:00Z'>Jan 31, 2023</time>
+                
+
+                
             </div>
+        
+
         
 
         
     </footer>
     
-
-    
 </div>
 
 </header>
+
+    
 
     <section class="article-content">
     
@@ -306,54 +308,18 @@
 <p>The hardware that is needed mostly relies on what I had already built, mainly the <a class="link" href="https://jjhorton.co.uk/posts/rp2040_pmod/" >RP2040 PMod Board</a> and the <a class="link" href="https://jjhorton.co.uk/posts/infraredsensorpmod/" >PMod IR Camera</a>, but there is the need for a board to interface between the HUB75 display and the RP2040 PMod board. While for initial testing it was not problem to drive the display directly, i decided to invest some time to make some proper interface boards.</p>
 <p>![Using the Raspberry Pi example with custom image](/img/hub75_textdispla   y.jpg)</p>
 <p>The proof of concept was to hook up the display directly to the <a class="link" href="https://jjhorton.co.uk/posts/rp2040_pmod/" >RP2040 PMod Board</a> which was completed using some short wires and a HUB75 example from the Raspberry Pi Pico github Repository. This allows for using a static preprocessed image when directly attached up, but this is a hacky solution, so hence the need for a more permanent solution.</p>
-<p><img src="/img/hub75_Schematic.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="PMod Hub75 Schematic"
-	
-	
-></p>
+<p><img alt="PMod Hub75 Schematic" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/hub75_Schematic.png"></p>
 <p>The design uses a SN74LVC8T245 which is an eight bit non-inverting bus transceiver, this is based loosely on a board design I saw used with the iceBreaker FPGA boards, but I use a larger variant of the chip because it is easier to solder and work with. The Schematic was designed with <a class="link" href="https://www.kicad.org/"  target="_blank" rel="noopener"
     >KiCAD</a> as with my other recent PCB&rsquo;s.</p>
-<p><img src="/img/hub75_PCB_Layout.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="PMod Hub75 PCB Layout"
-	
-	
-></p>
+<p><img alt="PMod Hub75 PCB Layout" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/hub75_PCB_Layout.png"></p>
 <p>The PCB&rsquo;s where then produced by <a class="link" href="https://jlcpcb.com/"  target="_blank" rel="noopener"
     >JLCPCB</a> in the excellent purple colour, for the labels this time I made use of <a class="link" href="https://github.com/gregdavill/KiBuzzard"  target="_blank" rel="noopener"
     >KiBuzzard</a> which allows me to generate the labels I use to show the signals on the hub75 connector.</p>
-<p><img src="/img/hub75_control_pcb.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Purple PCB’s from JLCPCB"
-	
-	
-></p>
+<p><img alt="Purple PCB’s from JLCPCB" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/hub75_control_pcb.jpg"></p>
 <p>The PCB&rsquo;s were assembled by hand using a solder stencil from <a class="link" href="https://jlcpcb.com/"  target="_blank" rel="noopener"
     >JLCPCB</a> that I used with my <a class="link" href="https://www.aliexpress.com/"  target="_blank" rel="noopener"
     >aliexpress</a> hot plate, the results are pretty good and I managed to get all five examples I built fully working.</p>
-<p><img src="/img/hub75_pmod_controller.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Assesmbed PMod Hub75 Boards"
-	
-	
-></p>
+<p><img alt="Assesmbed PMod Hub75 Boards" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/hub75_pmod_controller.jpg"></p>
 <p>With that completed and the previous attempts having creating an example that displays the values on a <a class="link" href="https://jjhorton.co.uk/posts/infraredsensorneopixel/" >8x8 neopixel display</a>,  which has many of the key features, but now I just needed to scale up the image.</p>
 <p>The first attempt to scale up the image to fit on the 64 by 64 LED matrix, worked by splitting up the pixels into an 8x8 grid, where each square controlled by the single values from the IR grid array. Each square has 8x8 indervidual RGB LED&rsquo;s, that are controlled, this is simple to implement in <code>c</code> and can be completed by just a few loops.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="c1">//upscale in 8x8 blocks of color
@@ -367,16 +333,7 @@
 </span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>The result is an image that fills the LED matrix, and help make it easy to see the image, but there are some limitations of this mainly how easy it is to interpret the image. The blocky nature of the image limits how useful it is, and is essentially just a scaled up version on the <a class="link" href="https://jjhorton.co.uk/posts/infraredsensorneopixel/" >Neopixel example</a>.</p>
-<p><img src="/img/hub75_scaled_img.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Initial image displayed on the screen"
-	
-	
-></p>
+<p><img alt="Initial image displayed on the screen" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/hub75_scaled_img.png"></p>
 <p>The next attempt I wanted to look at was smoothing the image, to make it appear as though the image has a much higher resolution. This removes the blocky values that I created before and attempts to guess the values in between the points, creating a smooth line between them, the 2d linear interpolation is often referred to Bilinear interpolation</p>
 <p>For this I use a simple two step process:</p>
 <ol>
@@ -433,21 +390,14 @@
 </span></span><span class="line"><span class="cl">            <span class="p">}</span>
 </span></span><span class="line"><span class="cl">        <span class="p">}</span>
 </span></span></code></pre></div><p>With that completed we can now send the image we h=have generated to the display, as the sensor only provides an image at a maximum rate of 10 frames per second there isn&rsquo;t much of a need to optimize this in this example.</p>
-<p><img src="/img/hub75_complete.png"
-	
-	
-	
-	loading="lazy"
-	
-	
-></p>
+<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/hub75_complete.png"></p>
 <p>I may in the future have a look at finding a way to implement <a class="link" href="https://en.wikipedia.org/wiki/Bicubic_interpolation"  target="_blank" rel="noopener"
     >bicubic interpolation</a>, as that would improve the image that is produced, but also I would like to mount the camera and RP2040 onto the back of the screen with a single power supply so only a single power supply is needed, but all that is a task for another day.</p>
 
 </section>
 
 
-    <footer class="article-footer">
+    <footer class="article-meta article-footer">
     
     <section class="article-tags">
         
@@ -474,21 +424,19 @@
 
     
 
-<aside class="related-content--wrapper">
+<aside>
     <h2 class="section-title">Related content</h2>
-    <div class="related-content">
-        <div class="flex article-list--tile">
+    <div class="subsection-list">
+        <div class="article-list--tile">
             
                 
 <article class="has-image">
     <a href="/posts/rp2040_mini_pmod/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/RP2040_mini_complete.jpg" loading="lazy" data-key="" data-hash="/img/RP2040_mini_complete.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post RP2040 Mini PMod" loading="lazy" src="/img/RP2040_mini_complete.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -496,18 +444,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/rp2040_pmod/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/rp2040pmod_blankpcb.jpg" loading="lazy" data-key="" data-hash="/img/rp2040pmod_blankpcb.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post RP2040 PMod PCB" loading="lazy" src="/img/rp2040pmod_blankpcb.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -515,18 +460,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/kicad-github-panels/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/RP2040_PCB_Panels.jpg" loading="lazy" data-key="" data-hash="/img/RP2040_PCB_Panels.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post Automatically panellization of Kicad PCB's with github Actions" loading="lazy" src="/img/RP2040_PCB_Panels.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -534,18 +476,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/chrismas_gps_countdown/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/countdown_gps_running.png" loading="lazy" data-key="" data-hash="/img/countdown_gps_running.png"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post Upgrading the christmas countdown with GPS" loading="lazy" src="/img/countdown_gps_running.png">
+
+        </div>
         
 
         <div class="article-details">
@@ -553,18 +492,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/gps_pmod_board/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/Pmod-GPS_Purple.jpg" loading="lazy" data-key="" data-hash="/img/Pmod-GPS_Purple.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post Creating a GPS PMod Board" loading="lazy" src="/img/Pmod-GPS_Purple.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -572,7 +508,6 @@
         </div>
     </a>
 </article>
-
             
         </div>
     </div>
@@ -581,6 +516,8 @@
      
     
         
+
+
     
 
     <footer class="site-footer">
@@ -594,107 +531,48 @@
     
     <section class="powerby">
         Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
-        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.29.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="4.0.4">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
     </section>
 </footer>
 
 
     
-<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
 
     
-    <div class="pswp__bg"></div>
-
-    
-    <div class="pswp__scroll-wrap">
-
-        
-        <div class="pswp__container">
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-        </div>
-
-        
-        <div class="pswp__ui pswp__ui--hidden">
-
-            <div class="pswp__top-bar">
-
-                
-
-                <div class="pswp__counter"></div>
-
-                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
-
-                <button class="pswp__button pswp__button--share" title="Share"></button>
-
-                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
-
-                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
-
-                
-                
-                <div class="pswp__preloader">
-                    <div class="pswp__preloader__icn">
-                        <div class="pswp__preloader__cut">
-                            <div class="pswp__preloader__donut"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                <div class="pswp__share-tooltip"></div>
-            </div>
-
-            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
-            </button>
-
-            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
-            </button>
-
-            <div class="pswp__caption">
-                <div class="pswp__caption__center"></div>
-            </div>
-
-        </div>
-
-    </div>
-
-</div><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
-                defer
-                >
-            </script><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
-                defer
-                >
-            </script><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
-            ><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
-            >
 
             </main>
         </div>
-        <script 
-                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
-                
-                >
-            </script><script type="text/javascript" src="/ts/main.1e9a3bafd846ced4c345d084b355fb8c7bae75701c338f8a1f8a82c780137826.js" defer></script>
-<script>
-    (function () {
-        const customFont = document.createElement('link');
-        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+        
+<script type="text/javascript" src="/ts/main.1ff1e5fdc4e178ed422e50aa407526dc552f26342d729343fded19416194382c.js" defer></script>
 
-        customFont.type = "text/css";
-        customFont.rel = "stylesheet";
-
-        document.head.appendChild(customFont);
-    }());
-</script>
 
     </body>
 </html>

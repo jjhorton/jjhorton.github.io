@@ -4,9 +4,16 @@
 <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Building an unnecessarily complex Neopixel based Drinks coaster">
 <title>Neopixel Drinks Coaster</title>
 
-<link rel='canonical' href='https://jjhorton.co.uk/posts/rp2040_coaster/'>
 
-<link rel="stylesheet" href="/scss/style.min.cafceab80bd9c57d34a3bee9b2e67b69b7a7589ed7125f09789bb7326211e718.css"><meta property='og:title' content="Neopixel Drinks Coaster">
+<link rel="canonical" href="https://jjhorton.co.uk/posts/rp2040_coaster/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.9dd7af98b07e23aa7c309e65c71433b5c71d75c419497ec33c3d448971d40405.css">
+<meta property='og:title' content="Neopixel Drinks Coaster">
 <meta property='og:description' content="Building an unnecessarily complex Neopixel based Drinks coaster">
 <meta property='og:url' content='https://jjhorton.co.uk/posts/rp2040_coaster/'>
 <meta property='og:site_name' content='James Horton'>
@@ -63,23 +70,17 @@
     </button>
 
     <header>
-        
-            
-            <figure class="site-avatar">
+        <figure class="site-avatar">
                 <a href="/">
-                
-                    
-                    
-                    
-                        
-                        <img src="/img/myavatar_hu_4d1ad2e58582ea55.png" width="300"
-                            height="300" class="site-logo" loading="lazy" alt="Avatar">
-                    
-                
+                    <img src="/img/myavatar.png" 
+                        width="150"
+                        height="150"
+                        class="site-logo"
+                        loading="lazy"
+                        alt="Avatar">
                 </a>
                 
             </figure>
-            
         
         
         <div class="site-meta">
@@ -91,7 +92,7 @@
                 <li>
                     <a 
                         href='https://github.com/jjhorton'
-                        target="_blank"
+                        
                         title="GitHub"
                         rel="me"
                     >
@@ -111,7 +112,7 @@
                 <li>
                     <a 
                         href='https://www.linkedin.com/in/jjhorton/'
-                        target="_blank"
+                        
                         title="LinkedIn"
                         rel="me"
                     >
@@ -132,7 +133,7 @@
                 <li>
                     <a 
                         href='https://twitter.com/JamesjHorton'
-                        target="_blank"
+                        
                         title="Twitter"
                         rel="me"
                     >
@@ -156,8 +157,6 @@
         <li >
             <a href='/' >
                 
-                
-                
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <polyline points="5 12 3 12 12 3 21 12 19 12" />
@@ -176,8 +175,6 @@
         <li >
             <a href='/pages/about/' >
                 
-                
-                
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <circle cx="12" cy="7" r="4" />
@@ -194,8 +191,6 @@
         
         <li >
             <a href='/posts/' >
-                
-                
                 
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
@@ -243,15 +238,13 @@
     
 
             <main class="main full-width">
-    <article class="main-article">
+    <article class="has-image main-article">
     <header class="article-header">
-        <div class="article-image">
-            <a href="/posts/rp2040_coaster/">
-                
-                    <img src="/img/NeopixelCoaster_PCB.jpg" loading="lazy" alt="Featured image of post Neopixel Drinks Coaster" />
-                
-            </a>
-        </div>
+    <div class="article-image">
+        <a href="/posts/rp2040_coaster/">
+            <img alt="Featured image of post Neopixel Drinks Coaster" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/NeopixelCoaster_PCB.jpg">
+        </a>
+    </div>
     
 
     <div class="article-details">
@@ -273,10 +266,14 @@
     
     
     
-    <footer class="article-time">
+    
+    
+    
+    <footer class="article-meta">
         
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
   <circle cx="18" cy="18" r="4" />
@@ -285,18 +282,23 @@
   <path d="M3 11h16" />
   <path d="M18 16.496v1.504l1 1" />
 </svg>
-                <time class="article-time--published">Jan 31, 2022</time>
+                    <time class="article-time--published" datetime='2022-01-31T00:00:00Z'>Jan 31, 2022</time>
+                
+
+                
             </div>
+        
+
         
 
         
     </footer>
     
-
-    
 </div>
 
 </header>
+
+    
 
     <section class="article-content">
     
@@ -304,29 +306,11 @@
     <p>This little project involved building something unnecessarily complex when there are many much cheaper options that would have done the job just fine. The reason for this was that my girlfriend likes the light up gin bottles from <a class="link" href="https://www.marksandspencer.com/ie/c/food/not-just-any-food/food-news/christmas-gin"  target="_blank" rel="noopener"
     >Marks and Spencer&rsquo;s</a>, and I though there could be a better way to create my own, and if your going to have a Light up bottle, it is always going to be improved by having programable RGB LED&rsquo;s.</p>
 <p>The design was to be simple, a drinks coaster made from a 10cm square PCB, which could be powered by one of the many USB-C chargers that we have round the house, with a number of RGB LED&rsquo;s on the top, which could light up any bottle or glass when placed on top of it. To detect when a drink was placed on, I planned on using small switches on each corner, that a micro-controller on board, could then be triggered by to set the RGB colors of.</p>
-<p><img src="/img/NeopixelCoaster_sch.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="kiCad Schematic for Rp2040 Coaster"
-	
-	
-></p>
+<p><img alt="kiCad Schematic for Rp2040 Coaster" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/NeopixelCoaster_sch.png"></p>
 <p>The design is a simple one that uses the parts I had readily available, given the on-going parts shortage, as a result the microcontroller is a RP2040, which seems massively overpowered but I have many at home and you have to use what is avalible today, but who needs a Duel Core processor to just drive a couple of LED&rsquo;s? The LED&rsquo;s are essentially Neopixels, the WS2812B LEDs, which I had a reel I purchased earlier in the year from Aliexpress, when I was building some little displays I used with the <a class="link" href="http://www.jjhorton.co.uk/posts/infraredsensorneopixel/"  target="_blank" rel="noopener"
     >Thermal Sensor</a>. Much of the rest of the design is based on the RP2040 <a class="link" href="https://datasheets.raspberrypi.com/rp2040/hardware-design-with-rp2040.pdf"  target="_blank" rel="noopener"
     >Reference design</a>, so was quick to pull together using KiCad, and before you know it the PCB is off to be manufactured.</p>
-<p><img src="/img/NeopixelCoaster_Render.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Render of the Rp2040 Coaster PCB"
-	
-	
-></p>
+<p><img alt="Render of the Rp2040 Coaster PCB" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/NeopixelCoaster_Render.png"></p>
 <p>With the PCB order, the next job was to add some sort of case or cover for the board, and protect it from the contents of the bottle which wuld be placed on top. For this I used OpenSCAD to produce a tight fitting cover which could be 3D printed. The Case makes use of a few simple shapes, producing a square with the shape of the PCB cut away, and by matching the dimensions closely I&rsquo;m able to get a case the pushes onto the board.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-OpenSCAD" data-lang="OpenSCAD"><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="nb">difference</span><span class="p">(){</span>
@@ -352,27 +336,9 @@
 </span></span><span class="line"><span class="cl">    <span class="p">}</span>  
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>OpenSCAD is great when you just want to assemble a few simple shapes pragmatically, but I found it difficult to use in this context building a more complex piece with elements that need to fit together. I might look at trying something like FreeCAD next time, as it might be better suited to my needs especially as the PCB can be easily imported into freecad to see how the shapes interact. Even with these issues, having a 3D printer at home means that even an error such as this can be quickly corrected and solved, although it seems wasteful taking 4 attempts to get a part to fit together well.</p>
-<p><img src="/img/NeopixelCoaster_Bodge.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="PCB with problems"
-	
-	
-></p>
+<p><img alt="PCB with problems" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/NeopixelCoaster_Bodge.jpg"></p>
 <p>The first revision of the PCB, was a bit of a fail, as after making a few late changes to the PCB, a power rail was added that went though the ground plane on the back of the PCB. I was able to bodge this, with a bit of thin wire and some careful cutting with a scalpel, to test the design, before making some quick corrections and then getting a fresh PCB made up. One advantage of this was it let me work on a case, and getting it to fit with the board I had made up which would have the same dimensions as the final board.</p>
-<p><img src="/img/Neopixel_WithCase.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Asseembled PCB with the 3D printed cover "
-	
-	
-></p>
+<p><img alt="Asseembled PCB with the 3D printed cover " loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Neopixel_WithCase.jpg"></p>
 <p>The code for controlling the board is just based on the examples provided with the Pico Board, which provides the functionality to send a stream of RGB values, to the interface and select the LED to be turned on. The decision on if to turn the coaster on is based on the number of the switches that are not high, the Pin Numbers for the switches are stored in <code>BUTTON_PINS</code>, and the first loop checks if they are high or low, the color that is then set is driven by the counter <code>my_test</code></p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">for</span><span class="p">(</span><span class="kt">int</span> <span class="n">level</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">level</span><span class="o">&lt;</span><span class="mi">180</span><span class="p">;</span> <span class="n">level</span><span class="o">++</span> <span class="p">){</span>
 </span></span><span class="line"><span class="cl">
@@ -398,16 +364,7 @@
 </span></span><span class="line"><span class="cl">	<span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>In the case where at least 3 of the buttons have triggered, the color is set from an array of values in <code>RGB_LOOKUP</code>, this contains the 180 RGB values that create the smooth color transitions, with the next value in the lookup table being selected after each loop, before resetting once all values have been used.</p>
-<p><img src="/img/NeopixelCoaster_Complete.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="The completed RP2040 powered coaster"
-	
-	
-></p>
+<p><img alt="The completed RP2040 powered coaster" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/NeopixelCoaster_Complete.jpg"></p>
 <p>With the code completed, the PCB and case assembled we can bring it all together, and see what we have. I&rsquo;m happy with the results, and the code, PCB and case can all be found on Github if you want to have a look. <a class="link" href="https://github.com/jjhorton/Rp2040_Coaster"  target="_blank" rel="noopener"
     >gihub.com/jjhorton/</a></p>
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Sometimes you think your Gin bottle needs RGB lights, and you end up building something unnecessary like this <a href="https://x.com/hashtag/electronics?src=hash&amp;ref_src=twsrc%5Etfw">#electronics</a> <a href="https://t.co/q5HyRK8X9F">pic.twitter.com/q5HyRK8X9F</a></p>&mdash; James Horton (@JamesjHorton) <a href="https://x.com/JamesjHorton/status/1488206830568419331?ref_src=twsrc%5Etfw">January 31, 2022</a></blockquote>
@@ -419,7 +376,7 @@
 </section>
 
 
-    <footer class="article-footer">
+    <footer class="article-meta article-footer">
     
     <section class="article-tags">
         
@@ -445,6 +402,8 @@
      
     
         
+
+
     
 
     <footer class="site-footer">
@@ -458,107 +417,48 @@
     
     <section class="powerby">
         Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
-        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.29.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="4.0.4">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
     </section>
 </footer>
 
 
     
-<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
 
     
-    <div class="pswp__bg"></div>
-
-    
-    <div class="pswp__scroll-wrap">
-
-        
-        <div class="pswp__container">
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-        </div>
-
-        
-        <div class="pswp__ui pswp__ui--hidden">
-
-            <div class="pswp__top-bar">
-
-                
-
-                <div class="pswp__counter"></div>
-
-                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
-
-                <button class="pswp__button pswp__button--share" title="Share"></button>
-
-                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
-
-                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
-
-                
-                
-                <div class="pswp__preloader">
-                    <div class="pswp__preloader__icn">
-                        <div class="pswp__preloader__cut">
-                            <div class="pswp__preloader__donut"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                <div class="pswp__share-tooltip"></div>
-            </div>
-
-            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
-            </button>
-
-            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
-            </button>
-
-            <div class="pswp__caption">
-                <div class="pswp__caption__center"></div>
-            </div>
-
-        </div>
-
-    </div>
-
-</div><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
-                defer
-                >
-            </script><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
-                defer
-                >
-            </script><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
-            ><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
-            >
 
             </main>
         </div>
-        <script 
-                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
-                
-                >
-            </script><script type="text/javascript" src="/ts/main.1e9a3bafd846ced4c345d084b355fb8c7bae75701c338f8a1f8a82c780137826.js" defer></script>
-<script>
-    (function () {
-        const customFont = document.createElement('link');
-        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+        
+<script type="text/javascript" src="/ts/main.1ff1e5fdc4e178ed422e50aa407526dc552f26342d729343fded19416194382c.js" defer></script>
 
-        customFont.type = "text/css";
-        customFont.rel = "stylesheet";
-
-        document.head.appendChild(customFont);
-    }());
-</script>
 
     </body>
 </html>

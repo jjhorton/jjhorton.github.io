@@ -4,9 +4,16 @@
 <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Modifying the IKEA Vindriktning with a Raspberry Pi Pico to integrate with Home Assistant">
 <title>Getting started IKEA Vindriktning in Home Assistant with Pico W</title>
 
-<link rel='canonical' href='https://jjhorton.co.uk/posts/ikea-air_quality-sensor/'>
 
-<link rel="stylesheet" href="/scss/style.min.cafceab80bd9c57d34a3bee9b2e67b69b7a7589ed7125f09789bb7326211e718.css"><meta property='og:title' content="Getting started IKEA Vindriktning in Home Assistant with Pico W">
+<link rel="canonical" href="https://jjhorton.co.uk/posts/ikea-air_quality-sensor/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.9dd7af98b07e23aa7c309e65c71433b5c71d75c419497ec33c3d448971d40405.css">
+<meta property='og:title' content="Getting started IKEA Vindriktning in Home Assistant with Pico W">
 <meta property='og:description' content="Modifying the IKEA Vindriktning with a Raspberry Pi Pico to integrate with Home Assistant">
 <meta property='og:url' content='https://jjhorton.co.uk/posts/ikea-air_quality-sensor/'>
 <meta property='og:site_name' content='James Horton'>
@@ -63,23 +70,17 @@
     </button>
 
     <header>
-        
-            
-            <figure class="site-avatar">
+        <figure class="site-avatar">
                 <a href="/">
-                
-                    
-                    
-                    
-                        
-                        <img src="/img/myavatar_hu_4d1ad2e58582ea55.png" width="300"
-                            height="300" class="site-logo" loading="lazy" alt="Avatar">
-                    
-                
+                    <img src="/img/myavatar.png" 
+                        width="150"
+                        height="150"
+                        class="site-logo"
+                        loading="lazy"
+                        alt="Avatar">
                 </a>
                 
             </figure>
-            
         
         
         <div class="site-meta">
@@ -91,7 +92,7 @@
                 <li>
                     <a 
                         href='https://github.com/jjhorton'
-                        target="_blank"
+                        
                         title="GitHub"
                         rel="me"
                     >
@@ -111,7 +112,7 @@
                 <li>
                     <a 
                         href='https://www.linkedin.com/in/jjhorton/'
-                        target="_blank"
+                        
                         title="LinkedIn"
                         rel="me"
                     >
@@ -132,7 +133,7 @@
                 <li>
                     <a 
                         href='https://twitter.com/JamesjHorton'
-                        target="_blank"
+                        
                         title="Twitter"
                         rel="me"
                     >
@@ -156,8 +157,6 @@
         <li >
             <a href='/' >
                 
-                
-                
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <polyline points="5 12 3 12 12 3 21 12 19 12" />
@@ -176,8 +175,6 @@
         <li >
             <a href='/pages/about/' >
                 
-                
-                
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <circle cx="12" cy="7" r="4" />
@@ -194,8 +191,6 @@
         
         <li >
             <a href='/posts/' >
-                
-                
                 
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
@@ -243,15 +238,13 @@
     
 
             <main class="main full-width">
-    <article class="main-article">
+    <article class="has-image main-article">
     <header class="article-header">
-        <div class="article-image">
-            <a href="/posts/ikea-air_quality-sensor/">
-                
-                    <img src="/img/2022-Ikea_Pico_w.jpg" loading="lazy" alt="Featured image of post Getting started IKEA Vindriktning in Home Assistant with Pico W" />
-                
-            </a>
-        </div>
+    <div class="article-image">
+        <a href="/posts/ikea-air_quality-sensor/">
+            <img alt="Featured image of post Getting started IKEA Vindriktning in Home Assistant with Pico W" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/2022-Ikea_Pico_w.jpg">
+        </a>
+    </div>
     
 
     <div class="article-details">
@@ -273,10 +266,14 @@
     
     
     
-    <footer class="article-time">
+    
+    
+    
+    <footer class="article-meta">
         
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z"/>
   <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
   <circle cx="18" cy="18" r="4" />
@@ -285,18 +282,23 @@
   <path d="M3 11h16" />
   <path d="M18 16.496v1.504l1 1" />
 </svg>
-                <time class="article-time--published">Nov 18, 2022</time>
+                    <time class="article-time--published" datetime='2022-11-18T00:00:00Z'>Nov 18, 2022</time>
+                
+
+                
             </div>
+        
+
         
 
         
     </footer>
     
-
-    
 </div>
 
 </header>
+
+    
 
     <section class="article-content">
     
@@ -314,28 +316,10 @@
     >Pico W</a> that I brought at release and had never used, so my task was use this after seeing a video on <a class="link" href="https://www.youtube.com/watch?v=dFDGtlSi9Eg"  target="_blank" rel="noopener"
     >YouTube</a> where the RP2040 was used to monitor a garage door.</p>
 <p>The first task is a matter of getting the sensor apart so that we can connect the sensor up to the Raspberry Pi Pico W. The back of the sensor is just secured with 4 screws, and with those removed it simply pulls apart, and we can see the sensor and the controller PCB inside.</p>
-<p><img src="/img/2022-Ikea_sensor_empty.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="IKEA Vindriktning opened"
-	
-	
-></p>
+<p><img alt="IKEA Vindriktning opened" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/2022-Ikea_sensor_empty.jpg"></p>
 <p>There are a number of options as to how I could have made use of the sensor, I chose to make use of the simplest which leaves the original electronics intact. The reason for me choosing this method is that I wanted to keep the functionality of the sensor the same that it was before, so that the front LED remains the same and the power USB-C plug still powers the whole device. This is the easiest method, requiring the attaching of 3 wires to some exposed pads on the PCB, for serial, power and ground. The wires on the <a class="link" href="https://www.ikea.com/gb/en/p/vindriktning-air-quality-sensor-80515910/"  target="_blank" rel="noopener"
     >IKEA Vindriktning</a> just need to be connected to the <code>5V</code>, <code>GND</code> and <code>REST</code> pins on the PCB.</p>
-<p><img src="/img/2022-Ikea_sensor_wires.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="IKEA Vindriktning with serial and power wires"
-	
-	
-></p>
+<p><img alt="IKEA Vindriktning with serial and power wires" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/2022-Ikea_sensor_wires.jpg"></p>
 <p>With the wires attached to the sensor&rsquo;s PCB, we now need to hook them up to the <a class="link" href="https://thepihut.com/products/raspberry-pi-pico-w"  target="_blank" rel="noopener"
     >Raspberry Pi Pico W</a>, we need to attach the Power and GND to appropriate pins and then the serial need to be attached to an appropriately capable pin, I selected the following:</p>
 <div class="table-wrapper"><table>
@@ -362,30 +346,12 @@
 </table></div>
 <p>Now with the modification complete we just need to flash the software onto the <a class="link" href="https://thepihut.com/products/raspberry-pi-pico-w"  target="_blank" rel="noopener"
     >Pico W</a>, before we seel the unit up.</p>
-<p><img src="/img/2022-Ikea_Pico_w_Installed.jpg"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Pico W installed within the IKEA Vindriktning"
-	
-	
-></p>
+<p><img alt="Pico W installed within the IKEA Vindriktning" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/2022-Ikea_Pico_w_Installed.jpg"></p>
 <p>For the next step we need to use <a class="link" href="https://esphome.io/"  target="_blank" rel="noopener"
     >ECP home</a> from within <a class="link" href="https://www.home-assistant.io/"  target="_blank" rel="noopener"
     >Home Assistant</a> which in my case all runs on a Raspberry Pi 4, I&rsquo;m running the development version of <a class="link" href="https://esphome.io/"  target="_blank" rel="noopener"
     >ECP Home</a>, as this has support for the Pico W, which should be available in the standard version soon.</p>
-<p><img src="/img/2022-Ikea-ecphome-add.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Add a Pico W in ECP Home"
-	
-	
-></p>
+<p><img alt="Add a Pico W in ECP Home" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/2022-Ikea-ecphome-add.png"></p>
 <p>To build the setup I&rsquo;m using the following configuration YAML file, this is made up a a few copy and pastes from a few locations on github that I failed to note down, but essentially it is using the <code>rp2040</code> platform on the <code>rpipiow</code> board, with enabling of the over the air updates (<code>OTA</code>) and the Home assistant API enabled. The most import settings to note as the <code>UART</code> and the <code>sensor</code> definition, which makes use of the same definitions that would have been used on the ECP32 boards, while setting the serial port to the <code>GPIO</code> pin we soldered the connector to.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-YAML" data-lang="YAML"><span class="line"><span class="cl"><span class="nt">esphome</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">ikea-sensor</span><span class="w">
@@ -425,36 +391,18 @@
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">pm_2_5</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="s2">&#34;Particulate Matter 2.5µm Concentration&#34;</span><span class="w">
 </span></span></span></code></pre></div><p>We just need to build the required image from within ECPHome using the Clean build option in the menu, then downloading from home assistant and onto the Pico W board using the <code>.u2f</code> file that just needs to be copied to the Pico W using its built in Micro USB port, using the <code>bootsel</code> option.</p>
-<p><img src="/img/2022-Ikea-ecphome-build.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Add a Pico W in ECP Home"
-	
-	
-></p>
+<p><img alt="Add a Pico W in ECP Home" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/2022-Ikea-ecphome-build.png"></p>
 <p>It is worth noting that on my Raspberry Pi 4 which hosts my <a class="link" href="https://www.home-assistant.io/"  target="_blank" rel="noopener"
     >Home Assistant</a> instance it took a good 10 minutes to build the image for the Pico as it needed to download all the required tools to build it first.</p>
 <p>With that all complete, it was then just a case of being able to squeeze the Pico W into the top of the <a class="link" href="https://www.ikea.com/gb/en/p/vindriktning-air-quality-sensor-80515910/"  target="_blank" rel="noopener"
     >IKEA Vindriktning</a> and attach the USB-C cable to provide power, within a couple of minutes it was showing in Home Assistant and I was able to add it to my dashboard.</p>
-<p><img src="/img/2022-Ikea-ha.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="Data from IKEA Vindriktning in Home Assistant"
-	
-	
-></p>
+<p><img alt="Data from IKEA Vindriktning in Home Assistant" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/2022-Ikea-ha.png"></p>
 <p>The data doesn&rsquo;t look to bad and is updating frequently, I&rsquo;m planning to set up a notification to warn me if the sensor is giving some consistent high readings so that I can do something about it. I will wait a week to two to build up enough background data to be able to add some reasonable limits.</p>
 
 </section>
 
 
-    <footer class="article-footer">
+    <footer class="article-meta article-footer">
     
     <section class="article-tags">
         
@@ -479,21 +427,19 @@
 
     
 
-<aside class="related-content--wrapper">
+<aside>
     <h2 class="section-title">Related content</h2>
-    <div class="related-content">
-        <div class="flex article-list--tile">
+    <div class="subsection-list">
+        <div class="article-list--tile">
             
                 
 <article class="has-image">
     <a href="/posts/rp2040_mini_pmod/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/RP2040_mini_complete.jpg" loading="lazy" data-key="" data-hash="/img/RP2040_mini_complete.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post RP2040 Mini PMod" loading="lazy" src="/img/RP2040_mini_complete.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -501,18 +447,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/kicad-github-panels/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/RP2040_PCB_Panels.jpg" loading="lazy" data-key="" data-hash="/img/RP2040_PCB_Panels.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post Automatically panellization of Kicad PCB's with github Actions" loading="lazy" src="/img/RP2040_PCB_Panels.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -520,18 +463,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/rp2040_pmod/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/rp2040pmod_blankpcb.jpg" loading="lazy" data-key="" data-hash="/img/rp2040pmod_blankpcb.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post RP2040 PMod PCB" loading="lazy" src="/img/rp2040pmod_blankpcb.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -539,18 +479,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/2024adventpihut/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/2024Advent_Day02.jpg" loading="lazy" data-key="" data-hash="/img/2024Advent_Day02.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post Pi Hut Let in Glow Advent Calendar" loading="lazy" src="/img/2024Advent_Day02.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -558,18 +495,15 @@
         </div>
     </a>
 </article>
-
             
                 
 <article class="has-image">
     <a href="/posts/ir_hub75/">
         
-        
-            <div class="article-image">
-                
-                    <img src="/img/hub75_header.jpg" loading="lazy" data-key="" data-hash="/img/hub75_header.jpg"/>
-                
-            </div>
+        <div class="article-image">
+            <img alt="Featured image of post Infrared Sensor with an LED Matrix" loading="lazy" src="/img/hub75_header.jpg">
+
+        </div>
         
 
         <div class="article-details">
@@ -577,7 +511,6 @@
         </div>
     </a>
 </article>
-
             
         </div>
     </div>
@@ -586,6 +519,8 @@
      
     
         
+
+
     
 
     <footer class="site-footer">
@@ -599,107 +534,48 @@
     
     <section class="powerby">
         Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
-        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.29.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="4.0.4">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
     </section>
 </footer>
 
 
     
-<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
 
     
-    <div class="pswp__bg"></div>
-
-    
-    <div class="pswp__scroll-wrap">
-
-        
-        <div class="pswp__container">
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-        </div>
-
-        
-        <div class="pswp__ui pswp__ui--hidden">
-
-            <div class="pswp__top-bar">
-
-                
-
-                <div class="pswp__counter"></div>
-
-                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
-
-                <button class="pswp__button pswp__button--share" title="Share"></button>
-
-                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
-
-                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
-
-                
-                
-                <div class="pswp__preloader">
-                    <div class="pswp__preloader__icn">
-                        <div class="pswp__preloader__cut">
-                            <div class="pswp__preloader__donut"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                <div class="pswp__share-tooltip"></div>
-            </div>
-
-            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
-            </button>
-
-            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
-            </button>
-
-            <div class="pswp__caption">
-                <div class="pswp__caption__center"></div>
-            </div>
-
-        </div>
-
-    </div>
-
-</div><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
-                defer
-                >
-            </script><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
-                defer
-                >
-            </script><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
-            ><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
-            >
 
             </main>
         </div>
-        <script 
-                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
-                
-                >
-            </script><script type="text/javascript" src="/ts/main.1e9a3bafd846ced4c345d084b355fb8c7bae75701c338f8a1f8a82c780137826.js" defer></script>
-<script>
-    (function () {
-        const customFont = document.createElement('link');
-        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+        
+<script type="text/javascript" src="/ts/main.1ff1e5fdc4e178ed422e50aa407526dc552f26342d729343fded19416194382c.js" defer></script>
 
-        customFont.type = "text/css";
-        customFont.rel = "stylesheet";
-
-        document.head.appendChild(customFont);
-    }());
-</script>
 
     </body>
 </html>
