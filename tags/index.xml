@@ -5,7 +5,37 @@
         <description>Recent content in Tags on James Horton</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en-uk</language>
-        <lastBuildDate>Thu, 02 Jan 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://jjhorton.co.uk/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://jjhorton.co.uk/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Cycling</title>
+            <link>https://jjhorton.co.uk/tags/cycling/</link>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://jjhorton.co.uk/tags/cycling/</guid>
+            <description></description>
+        </item><item>
+            <title>E-Bike</title>
+            <link>https://jjhorton.co.uk/tags/e-bike/</link>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://jjhorton.co.uk/tags/e-bike/</guid>
+            <description></description>
+        </item><item>
+            <title>Gravel</title>
+            <link>https://jjhorton.co.uk/tags/gravel/</link>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://jjhorton.co.uk/tags/gravel/</guid>
+            <description></description>
+        </item><item>
+            <title>Strava</title>
+            <link>https://jjhorton.co.uk/tags/strava/</link>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://jjhorton.co.uk/tags/strava/</guid>
+            <description></description>
+        </item><item>
+            <title>Zwift</title>
+            <link>https://jjhorton.co.uk/tags/zwift/</link>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://jjhorton.co.uk/tags/zwift/</guid>
+            <description></description>
+        </item><item>
             <title>Raspberry Pi</title>
             <link>https://jjhorton.co.uk/tags/raspberry-pi/</link>
             <pubDate>Thu, 02 Jan 2025 00:00:00 +0000</pubDate>
@@ -48,7 +78,7 @@
             <guid>https://jjhorton.co.uk/tags/github/</guid>
             <description></description>
         </item><item>
-            <title>Kicad</title>
+            <title>KiCAD</title>
             <link>https://jjhorton.co.uk/tags/kicad/</link>
             <pubDate>Fri, 20 Oct 2023 00:00:00 +0000</pubDate>
             <guid>https://jjhorton.co.uk/tags/kicad/</guid>
