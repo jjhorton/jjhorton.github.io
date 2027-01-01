@@ -304,13 +304,13 @@
     
     
     <p>The Pluto SDR is available from a number of suppliers, I got this one from mouser, and the stock was recent enough to be one of the current version, which allows access to a great extra feature, a second Receive and Transmit Chain. All that is required is a few modifications that can be done at home to allow physical access and then enable the ports.</p>
-<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Pluto_SDR_Origonal.jpg"></p>
+<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/Pluto_SDR_Origonal.jpg"></p>
 <p>The first step for me was adding in the physical place for the SMA connectors that will take the signal out of the case, for this I drilled two holes to drop the panel mount connectors. I chose to place these either side of the existing RF connections, but there are plenty of options that could be done here.</p>
-<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Pluto_SDR_Drilling.jpg"></p>
+<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/Pluto_SDR_Drilling.jpg"></p>
 <p>With the holes for the connectors, next up is finding and mounting the cables to break out the RF connections from the board. This is where I use some ufl to sma cables from amazon, which mount from the PCB straight into the new holes in the case.</p>
-<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Pluto_SDR_PCB.jpg"></p>
+<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/Pluto_SDR_PCB.jpg"></p>
 <p>With those in place it is just a case of making sure the excess cable can fit inside the case, and getting everything closed back up again.</p>
-<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Pluto_SDR_FacePlateInstalled.jpg"></p>
+<p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/Pluto_SDR_FacePlateInstalled.jpg"></p>
 <p>We do need to deal with the firmware side of the Pluto SDR, to enable the extra channel and update to the latest firmware which supports 2 channel operation as the firmware that came on my device was old enough it wasn&rsquo;t supported.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">fw_setenv attr_name compatible
 </span></span><span class="line"><span class="cl">fw_setenv compatible ad9361
@@ -326,7 +326,7 @@
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="o">[</span>USB_ETHERNET<span class="o">]</span>
 </span></span><span class="line"><span class="cl"><span class="nv">ipaddr_eth</span> <span class="o">=</span> 192.168.0.12
 </span></span><span class="line"><span class="cl"><span class="nv">netmask_eth</span> <span class="o">=</span> 255.255.255.0
-</span></span></code></pre></div><p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Pluto_SDR_CompleteRunning.jpg"></p>
+</span></span></code></pre></div><p><img loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/Pluto_SDR_CompleteRunning.jpg"></p>
 <p>As i have my pluto setup on my home network using a USB to ethernet adapter my code uses the pluto&rsquo;s IP address to look it up and stream data other my home network back to my PC which I access it from.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">adi</span>
 </span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>

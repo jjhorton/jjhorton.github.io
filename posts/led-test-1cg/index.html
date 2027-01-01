@@ -317,9 +317,9 @@
     >github.com/Avnet/petalinux</a> (2022.2 Branch)</li>
 </ul>
 <p>As I was looking to interact with the hardware in this case, I opened up the Vivado Block diagram that was created by the reference designs build script. From this reference design we can have a look to see the that both the LED&rsquo;s have been connected to GPIO AXI blocks.</p>
-<p><img alt="Vivado Block diagram" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/LED1GC_Vivado_BaseBlock.png"></p>
+<p><img alt="Vivado Block diagram" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/LED1GC_Vivado_BaseBlock.png"></p>
 <p>The address map screen lets me see where these are connected in the design and the address that will need to be used to access them from within petalinux.</p>
-<p><img alt="Vivado Address Map" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/LED1GC_Vivado_AddressMap.png"></p>
+<p><img alt="Vivado Address Map" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/LED1GC_Vivado_AddressMap.png"></p>
 <p>From this we can work out that the following RGB LED&rsquo;s are connected at the axi memory locations.</p>
 <div class="table-wrapper"><table>
 	<thead>
@@ -434,7 +434,7 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">	<span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p><img alt="LED cycling thought the colours as expected" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/LED1GC_FlashingLEDs.gif"></p>
+</span></span></code></pre></div><p><img alt="LED cycling thought the colours as expected" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/LED1GC_FlashingLEDs.gif"></p>
 
 </section>
 

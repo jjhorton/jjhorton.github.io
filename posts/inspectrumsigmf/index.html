@@ -337,7 +337,7 @@ sudo make install
 </code></pre><p>This means that I won&rsquo;t be able to open sigmf files in <a class="link" href="https://github.com/miek/inspectrum"  target="_blank" rel="noopener"
     >Inspectrum</a>, as <a class="link" href="https://github.com/miek/inspectrum"  target="_blank" rel="noopener"
     >Inspectrum</a> will now throw an error even when you attempt to open just the binary <code>.sigmf-data</code> files, in the newer versions.</p>
-<p><img alt="Inspectrum Error opening Sigmf File" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Inspectrum_SigMF_Error.png"></p>
+<p><img alt="Inspectrum Error opening Sigmf File" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/Inspectrum_SigMF_Error.png"></p>
 <p>The issue I found next was that there were no clear instructions on how to install this <a class="link" href="https://github.com/deepsig/libsigmf"  target="_blank" rel="noopener"
     >libsigmf</a> within its git repository, this seemed to be some assumed knowledge which I was clearly lacking. After a hunt around the repo, and looking though the github workflow files it was possible to work out the steps I seemed, by building and installing the <a class="link" href="https://github.com/deepsig/libsigmf"  target="_blank" rel="noopener"
     >libsigmf</a> examples, which seemed to get the missing <a class="link" href="https://github.com/deepsig/libsigmf"  target="_blank" rel="noopener"
@@ -366,7 +366,7 @@ sudo -H cmake --install build
 -- Configuring done
 -- Generating done
 </code></pre><p>From here is just a case of completing the build, running <code>instpectrum</code> and opening up a sigmf file.</p>
-<p><img alt="Sigmf File with annotations" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/Inspectrum_WithAnnotations.png"></p>
+<p><img alt="Sigmf File with annotations" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/Inspectrum_WithAnnotations.png"></p>
 <p>This means that I can now have a good look at some of the data files complete with the annotations that I have downloaded and wanted to explore. The files I am taking a look at are downloaded from <a class="link" href="https://deepsig.ai"  target="_blank" rel="noopener"
     >DeepSig</a> for a competition being run at <a class="link" href="https://www.spawc2021.com/data-competition/"  target="_blank" rel="noopener"
     >IEEE International Workshop on Signal Processing Advances in Wireless Communications</a>, with this synthetic dataset of over 100Gb of RF data making up the <a class="link" href="https://eval.ai/web/challenges/challenge-page/1057/overview"  target="_blank" rel="noopener"

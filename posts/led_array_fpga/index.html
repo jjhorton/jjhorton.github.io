@@ -304,7 +304,7 @@
     
     
     <p>After finally finishing of the <a class="link" href="https://jjhorton.co.uk/posts/led_array/" >LED Array PMod Board example</a>, it was also long over due getting an example up and running with the FPGA Development Board. For the FPGA I was aiming to create a design that can be controlled over serial rather than running locally like the software based design.</p>
-<p><img alt="Assembled LED Array PMod Board" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/LED_Array_Board_Only.jpg"></p>
+<p><img alt="Assembled LED Array PMod Board" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/LED_Array_Board_Only.jpg"></p>
 <p>The first thing to consider is the sub system that controls sending the data, for this to work as intended we need a system clock which is derived from the FPGA Clock, this is used to control the rate at which data is sent out to the <a class="link" href="https://github.com/jjhorton/PMod/blob/master/PMod_LEDArray/Docs/TM1640.pdf"  target="_blank" rel="noopener"
     >GN1640</a> chip that controlls the LED&rsquo;s</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-verilog" data-lang="verilog"><span class="line"><span class="cl">    <span class="c1">// clock rate for calculating the clock divider
@@ -591,7 +591,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">ser</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s1">&#39;A&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">ser</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="n">tx_amp</span><span class="p">))</span>
 </span></span></code></pre></div><p>The final part of the example then uses the same serial commands as before to send the values to the display, which can be run in a loop to display the changing audio levels received.</p>
-<p><img alt="Frequency Response displayed on the LED Array" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="img/LED_Array_FPGA_Complete.jpg"></p>
+<p><img alt="Frequency Response displayed on the LED Array" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/img/LED_Array_FPGA_Complete.jpg"></p>
 <p>The complete code example is stored in the <a class="link" href="https://github.com/jjhorton/PMod/tree/master/PMod_LEDArray/Firmware"  target="_blank" rel="noopener"
     >GitHub repo</a> which includes the completed code and make scripts for building and programming the FPGA.</p>
 
